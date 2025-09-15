@@ -1,0 +1,19 @@
+{
+  "name": "api-carros",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls && nodemon server.js"
+  },
+  "keywords": ["Carros", "SENAI", "BackEnd"],
+  "author": "Manuela Maestro",
+  "license": "MIT",
+  "description": "Atividade criando API dos Carros da Pixar!",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
